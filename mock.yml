@@ -1,0 +1,27 @@
+
+port: 3000
+routes:
+  - method: GET
+    path: /users/:id
+    status: 200
+    delay_ms: 200
+    headers:
+      Content-Type: application/json
+    body: |
+      {
+        "id": "{{params.id}}",
+        "name": "{{fake "person.firstName"}} {{fake "person.lastName"}}",
+        "email": "{{fake "internet.email"}}",
+        "ts": "{{now}}"
+      }
+
+  - method: POST
+    path: /login
+    status: 200
+    headers:
+      Content-Type: application/json
+    body: |
+      {
+        "token": "{{fake "string.uuid"}}",
+        "user": "{{body.username}}"
+      }

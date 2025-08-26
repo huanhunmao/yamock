@@ -1,0 +1,32 @@
+{
+  "name": "yamock",
+  "version": "0.1.0",
+  "description": "\ud83e\uddea YAML-driven mock API server. Express + Handlebars templating + Faker helper.",
+  "bin": {
+    "yamock": "bin/cli.js"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "node bin/cli.js --file mock.yml --port 3000",
+    "start": "node bin/cli.js --file mock.yml --port 3000"
+  },
+  "keywords": [
+    "mock",
+    "server",
+    "yaml",
+    "faker",
+    "templating",
+    "api",
+    "express"
+  ],
+  "author": "Open Source Community",
+  "license": "MIT",
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "chalk": "^5.3.0",
+    "express": "^4.19.2",
+    "handlebars": "^4.7.8",
+    "minimist": "^1.2.8",
+    "yaml": "^2.5.1"
+  }
+}
